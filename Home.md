@@ -9,7 +9,7 @@
 - [Role Menu](https://www.notion.so/c12f82047f5b47829b3ee78b62b44d10)
 - [History](https://www.notion.so/c12f82047f5b47829b3ee78b62b44d10)
 - [Login](https://www.notion.so/c12f82047f5b47829b3ee78b62b44d10)
-- [Logging](https://www.notion.so/c12f82047f5b47829b3ee78b62b44d10)
+- [Report](https://www.notion.so/c12f82047f5b47829b3ee78b62b44d10)
 
 ## Service Master Config - 화면
 
