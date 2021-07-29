@@ -1,4 +1,4 @@
-# Smart Editor Admin 도구 개선 프로젝트 기능 명세서
+# 새로운 Smart Editor Admin 도구 기능 명세서
 
 ## 목차
 
