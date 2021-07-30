@@ -2,7 +2,6 @@
 
 Admin 도구 패키지 다이어그램 입니다.
 
-[https://open.oss.navercorp.com/storage/user/223/files/d96a9c80-b70e-11eb-97f9-4e2b97faf203](https://open.oss.navercorp.com/storage/user/223/files/d96a9c80-b70e-11eb-97f9-4e2b97faf203)
 
 패키지 다이어그램에서 현재 Domain 하위 패키지에 해당하는 5개의 패키지가 존재합니다.
 
